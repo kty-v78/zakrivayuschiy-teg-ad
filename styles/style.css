@@ -1,0 +1,268 @@
+<<<<<<< HEAD
+/* Основные стили проекта */
+.page {
+  min-inline-size: 320px;
+  min-block-size: 100dvb;
+  color: var(--page-text);
+  font-family: var(--font-main), Arial, sans-serif;
+  font-variation-settings: "wght" var(--font-weight-main);
+  background-color: var(--page-background);
+  background-image: var(--grid-gradient);
+  background-size: cover;
+  background-attachment: fixed;
+}
+.content-width {
+  inline-size: var(--content-width);
+  max-inline-size: calc(100% - 40px);
+  margin-inline: auto;
+}
+.header {
+  position: relative;
+  display: grid;
+  min-block-size: 100svh;
+  padding: clamp(24px, 5vw, 72px);
+  overflow: hidden;
+  place-items: center;
+}
+.header__inner {
+  position: relative;
+  z-index: 1;
+  inline-size: var(--content-width);
+  max-inline-size: 100%;
+  padding: clamp(24px, 5vw, 64px);
+  border: 2px solid var(--page-text);
+  background: rgb(231 231 231 / 78%);
+  box-shadow: 12px 12px 0 var(--page-text);
+}
+.header__overline,
+.header__eyebrow,
+.intro__eyebrow {
+  font-family: var(--font-accent);
+  font-size: clamp(9px, 1.3vw, 12px);
+  line-height: 1.8;
+}
+.header__title {
+  margin-block: clamp(24px, 5vw, 48px);
+  font-family: var(--font-accent);
+  font-size: clamp(24px, 5.5vw, 64px);
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.header__subtitle {
+  max-inline-size: 560px;
+  font-size: clamp(16px, 2vw, 20px);
+  line-height: 1.6;
+}
+.header__link {
+  display: inline-block;
+  margin-block-start: 32px;
+  padding-block: 8px;
+  color: var(--page-text);
+  font-family: var(--font-accent);
+  font-size: 10px;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.header__decoration {
+  position: absolute;
+  inset-inline-end: 4vw;
+  inset-block-end: 2vh;
+  color: rgb(255 0 112 / 15%);
+  font-family: var(--font-accent);
+  font-size: clamp(100px, 25vw, 360px);
+  line-height: 1;
+  pointer-events: none;
+}
+.main { padding-block: clamp(64px, 10vw, 120px); }
+.intro { margin-block-end: clamp(36px, 6vw, 64px); }
+.intro__eyebrow { margin-block-end: 20px; color: #a00048; }
+.intro__title {
+  max-inline-size: 620px;
+  font-size: clamp(28px, 5vw, 48px);
+  line-height: 1.15;
+}
+.intro__text {
+  max-inline-size: 620px;
+  margin-block-start: 20px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.cards { display: grid; gap: clamp(32px, 5vw, 56px); }
+.card {
+  border: 2px solid var(--page-text);
+  background: #e7e7e7;
+  box-shadow: 8px 8px 0 var(--page-text);
+}
+.card__title {
+  padding: 22px clamp(16px, 3vw, 28px);
+  font-size: clamp(18px, 2.5vw, 24px);
+  font-variation-settings: "wght" var(--font-weight-heading);
+  line-height: 1.3;
+}
+.card__image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-block: 2px solid var(--page-text);
+  background: #333;
+}
+.card__image {
+  inline-size: 100%;
+  aspect-ratio: 1.5;
+  object-fit: cover;
+}
+.card__image-filter-1 { filter: saturate(.75) contrast(1.15); }
+.card__image-filter-2 { filter: hue-rotate(28deg) saturate(1.35); }
+.card__image-filter-3 { filter: grayscale(.3) sepia(.35); }
+.card__image-filter-4 { filter: contrast(1.2) brightness(.85) saturate(1.4); }
+.card__image-filter-5 { filter: hue-rotate(-25deg) grayscale(.2); }
+.card__image-filter-6 { filter: saturate(1.6) brightness(1.08); }
+.card__image-filter-7 { filter: sepia(.45) contrast(1.15); }
+.card__image-filter-8 { filter: grayscale(.45) hue-rotate(140deg) contrast(1.2); }
+.card__label {
+  position: absolute;
+  inset-block-start: 20px;
+  inset-inline-end: 20px;
+  max-inline-size: calc(100% - 40px);
+  color: var(--label-stroke);
+  font-family: var(--font-accent);
+  font-size: clamp(9px, 1.3vw, 12px);
+  line-height: 1.5;
+  text-transform: uppercase;
+  opacity: .9;
+  mix-blend-mode: hard-light;
+  text-shadow: 1px 1px 0 #000, -1px -1px 0 #000;
+}
+@supports (-webkit-text-stroke: 1px #fff) {
+  .card__label {
+    -webkit-text-stroke: 1px var(--label-stroke);
+    text-stroke: 1px var(--label-stroke);
+    color: transparent;
+    text-shadow: none;
+  }
+}
+.card__content { padding: clamp(16px, 3vw, 28px); }
+.card__text { font-size: 17px; line-height: 1.6; }
+.card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-block-start: 24px;
+}
+.button {
+  position: relative;
+  display: inline-flex;
+  min-block-size: 38px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 14px;
+  overflow: hidden;
+  border: 2px solid var(--page-text);
+  color: var(--button-text-color);
+  background: var(--page-text);
+  font-family: var(--font-accent);
+  font-size: 10px;
+  line-height: 1.4;
+  cursor: pointer;
+  isolation: isolate;
+}
+.button::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: #ff0070;
+  content: "";
+  transform: translateX(-101%);
+  transition: transform .5s ease-in-out;
+}
+.button:hover::before { transform: translateX(0); }
+.button:focus { outline: none; }
+.button:focus-visible { box-shadow: 2px 2px 0 var(--accent-color); }
+.button__text { position: relative; z-index: 1; mix-blend-mode: difference; }
+.card__icon-button {
+  display: grid;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 4px;
+  border: 2px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  place-items: center;
+  transition: border-color .3s ease;
+}
+.card__icon-button:focus { outline: none; }
+.card__icon-button:focus-visible { border-color: var(--accent-color); }
+.like-icon { inline-size: 39px; block-size: 36px; overflow: visible; transform-origin: center; }
+.save-section {
+  display: grid;
+  justify-items: center;
+  gap: 24px;
+  margin-block-start: clamp(64px, 10vw, 120px);
+  text-align: center;
+}
+.save-section p { max-inline-size: 460px; font-size: 18px; line-height: 1.5; }
+.save-button { min-block-size: 56px; padding-inline: 20px; }
+.save-button__icon { inline-size: 21px; block-size: 21px; flex: none; mix-blend-mode: difference; }
+.footer {
+  display: flex;
+  min-block-size: 180px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 30px 20px;
+  border-block-start: 1px solid var(--page-text);
+  text-align: center;
+}
+.footer p { font-family: var(--font-accent); font-size: clamp(12px, 2vw, 18px); }
+.footer span { font-size: 13px; }
+.dialog {
+  inline-size: min(353px, calc(100% - 40px));
+  padding: 30px;
+  border: 2px solid var(--page-text);
+  color: var(--page-text);
+  background: #e7e7e7;
+}
+.dialog:not([open]) { display: none; }
+.dialog[open] {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 20px;
+}
+.dialog::backdrop { background: rgb(0 0 0 / .75); }
+.dialog__icon { inline-size: 39px; block-size: 39px; }
+.dialog__text { font-family: var(--font-accent); font-size: 14px; line-height: 1.5; }
+.dialog__button { grid-column: 1 / -1; inline-size: 100%; }
+@media (width <= 375px) {
+  .header { padding: 20px; }
+  .header__inner { padding: 24px 18px; }
+  .header__title { font-size: clamp(22px, 7vw, 28px); }
+  .header__subtitle { font-size: 15px; }
+  .card__title { padding: 18px 14px; }
+  .card__content { padding: 14px; }
+  .card__text { font-size: 16px; }
+  .card__label { inset-block-start: 10px; inset-inline-end: 10px; }
+  .save-button { max-inline-size: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
+=======
+/* Здесь вы напишете основную часть стилей страницы.
+
+Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
+✦ like-icon — для svg-иконки анимированного сердца
+✦ card__like-button — для кнопки Like рядом с иконкой
+✦ card__icon-button — для кнопки, оборачивающей иконку
+✦ card__icon-button — для кнопки, оборачивающей иконку
+✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
+✦ button__text — для обозначения текстового элемента внутри кнопки
+
+*/
+
+.page {
+  min-inline-size: 320px;
+  min-block-size: 100dvb;
+>>>>>>> cbb84240a193a93cd88c7a945e271b1737e40048
+}

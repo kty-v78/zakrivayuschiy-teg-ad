@@ -1,0 +1,63 @@
+<<<<<<< HEAD
+/* Переходы и анимация сердца */
+.like-icon .contour { transition: fill .1s linear; }
+.like-icon .core {
+  fill: transparent;
+  transition: fill .3s linear .03s;
+}
+.like-icon .main-body {
+  fill: transparent;
+  transition: fill .3s linear;
+}
+.like-icon .sparks { opacity: 0; }
+.like-icon:hover .core,
+.like-icon:active .core { fill: var(--animation-fill-color); transition-delay: 0s; }
+.like-icon:hover .main-body,
+.like-icon:active .main-body {
+  fill: var(--animation-fill-color);
+  transition-delay: .05s;
+}
+.like-icon:active .core,
+.like-icon:active .main-body { fill: var(--animation-fill-color); }
+.like-icon.is-liked .core {
+  fill: var(--animation-fill-color);
+  transition-delay: 0s;
+}
+.like-icon.is-liked .main-body {
+  fill: var(--animation-fill-color);
+  transition-delay: .05s;
+}
+.like-icon.is-liked .contour {
+  fill: var(--animation-fill-color);
+  transition: fill .3s linear .06s;
+}
+.like-icon.is-liked .sparks {
+  animation: sparks .3s ease-in .3s 1;
+}
+.like-icon.is-liked .heart {
+  animation: heart-scale .3s ease-in .1s 1;
+}
+
+@keyframes heart-scale {
+  from { transform: scale(1); }
+  50% { transform: scale(1.25); }
+  to { transform: scale(1); }
+}
+@keyframes sparks {
+  0% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
+}
+=======
+/* Опишите в этом файле все keyframes для проекта и стили анимаций иконки Like.
+
+Будьте внимательны! Для корректной работы скриптов на этом сайте нужно, чтобы в HTML некоторые классы были названы особым образом:
+✦ like-icon — для svg-иконки анимированного сердца
+✦ card__like-button — для кнопки Like рядом с иконкой
+✦ card__icon-button — для кнопки, оборачивающей иконку
+✦ card__icon-button — для кнопки, оборачивающей иконку
+✦ is-liked — для обозначения состояния лайкнутой иконки в виде сердца
+✦ button__text — для обозначения текстового элемента внутри кнопки
+
+*/
+>>>>>>> cbb84240a193a93cd88c7a945e271b1737e40048

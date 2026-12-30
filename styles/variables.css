@@ -1,0 +1,24 @@
+<<<<<<< HEAD
+:root {
+  --font-main: "Inter", Arial, sans-serif;
+  --font-accent: "PressStart2P", fantasy;
+  --font-weight-main: 400;
+  --font-weight-heading: 700;
+  --page-width: clamp(320px, 100%, 1440px);
+  --content-width: clamp(288px, 70vw, 700px);
+  --page-background: #e7e7e7;
+  --page-text: #1a1a1a;
+  --accent-color: #ff0070;
+  --button-text-color: #fff;
+  --animation-fill-color: #ff0070;
+  --contour-color: #ff0070;
+  --grid-gradient: repeating-linear-gradient(90deg, #d3d3d3 0 1px, transparent 1px 2px),
+    repeating-linear-gradient(180deg, #d3d3d3 0 1px, transparent 1px 2px),
+    linear-gradient(180deg, #e7e7e7 0.01%, #1a1a1a 100%);
+  --card-gap: 20px;
+  --outline-color: #ff0070;
+  --label-stroke: #fff;
+}
+=======
+/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+>>>>>>> cbb84240a193a93cd88c7a945e271b1737e40048
